@@ -1,0 +1,7 @@
+node_modules/
+user_data/
+config.json
+credentials.json
+*.png
+*.webp
+.DS_Store

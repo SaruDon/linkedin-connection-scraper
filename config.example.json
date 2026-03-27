@@ -1,0 +1,7 @@
+{
+  "email": "your-email@example.com",
+  "password": "your-password",
+  "operaPath": "/usr/bin/opera",
+  "mongoConnectionString": "mongodb+srv://user:pass@cluster.mongodb.net/dbname",
+  "googleSheetId": "your-google-sheet-id"
+}
